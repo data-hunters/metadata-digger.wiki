@@ -12,3 +12,4 @@ We created blog posts and videos explaining particular aspects of Metadata Digge
 
 * [YouTube Channel](https://www.youtube.com/channel/UCDojPnXkn0cvY8RqAjntNYA)
 * [Posts about Metadata Digger on our blog](https://blog.datahunters.ai/category/metadata-digger/)
+* Read more on [Tutorials page](https://github.com/data-hunters/metadata-digger/wiki/Tutorials)
