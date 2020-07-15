@@ -6,6 +6,7 @@
 * Exif data search with Metadata Digger & Solr - divided into two parts:
   * [Part I](https://blog.datahunters.ai/2020/05/exif-data-search-with-solr-and-metadata-digger-part-i/) - focused on GPS data (number of satellites, Spatial Search), Boolean operators, numerical fields
   * [Part II](https://blog.datahunters.ai/2020/06/exif-data-search-with-solr-and-metadata-digger-part-ii/) - date/time filtering, fuzzy search, etc.
+* [Using Deep Learning in OSINT for metadata (Exif) enrichment](https://blog.datahunters.ai/2020/07/using-deep-learning-in-osint-for-metadata-exif-enrichment/)
 
 ## Videos
 
